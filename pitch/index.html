@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter Trip Pitch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; a 14-night route strip up top, then the day list, then what to decide on the call. */
+:root {
+  --bg: #f2f5f3;
+  --surface: #ffffff;
+  --fg: #15211d;
+  --muted: #586863;
+  --line: #d5dfdb;
+  --th: #0d7a68;        /* Thailand: karst-water jade */
+  --th-soft: #dcefe9;
+  --vn: #a8661a;        /* Vietnam: lantern amber */
+  --vn-soft: #f5e8d6;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1513; --surface: #16201d; --fg: #e3ebe7; --muted: #94a59f; --line: #2a3632;
+    --th: #46c2aa; --th-soft: #173731; --vn: #e2a853; --vn-soft: #3a2c19;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1513; --surface: #16201d; --fg: #e3ebe7; --muted: #94a59f; --line: #2a3632;
+  --th: #46c2aa; --th-soft: #173731; --vn: #e2a853; --vn-soft: #3a2c19;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--body); font-size: 16px; line-height: 1.55;
+  padding-inline: 16px; padding-block: 40px 64px;
+}
+.wrap { max-width: 760px; margin: 0 auto; display: grid; gap: 48px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 6vw, 2.9rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; font-weight: 700; }
+h3 { font-size: 1.05rem; font-weight: 700; }
+p { margin: 0; max-width: 65ch; }
+a { color: inherit; text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--th); outline-offset: 2px; }
+.eyebrow { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+section { display: grid; gap: 16px; }
+
+/* Header */
+header { display: grid; gap: 14px; }
+.lede { font-size: 1.1rem; color: var(--muted); }
+.lede strong { color: var(--fg); font-weight: 600; }
+
+/* Photos */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0; }
+.hero figure { margin: 0; display: grid; gap: 6px; min-width: 0; }
+.hero img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; background: var(--line); }
+.hero figcaption { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+.hero figcaption i { width: 8px; height: 8px; border-radius: 2px; flex: none; }
+.day-photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; background: var(--line); }
+@media (max-width: 480px) { .hero { grid-template-columns: 1fr; } .hero img { aspect-ratio: 16 / 9; } }
+
+/* Route strip */
+.strip { display: flex; gap: 3px; height: 54px; }
+.seg { flex-grow: var(--n); flex-basis: 0; min-width: 0; border-radius: 4px; display: flex; flex-direction: column; justify-content: center; padding-inline: 8px; overflow: hidden; }
+.seg.th { background: var(--th-soft); box-shadow: inset 0 3px 0 var(--th); }
+.seg.vn { background: var(--vn-soft); box-shadow: inset 0 3px 0 var(--vn); }
+.seg b { font-family: var(--mono); font-size: 0.95rem; font-weight: 500; }
+.seg span { font-size: 0.72rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.strip-legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.85rem; color: var(--muted); }
+.strip-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+@media (max-width: 560px) { .seg span { display: none; } .seg { padding-inline: 4px; align-items: center; } }
+
+/* Why */
+.wants { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 24px; padding: 0; margin: 0; list-style: none; }
+.wants li { display: grid; gap: 2px; padding-top: 10px; border-top: 1px solid var(--line); min-width: 0; }
+.wants b { font-weight: 600; }
+.wants span { color: var(--muted); font-size: 0.92rem; }
+
+/* Days */
+.country { display: grid; gap: 4px; }
+.country-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 8px; border-bottom: 2px solid var(--c); }
+.country-head h2 { color: var(--c); }
+.th-scope { --c: var(--th); }
+.vn-scope { --c: var(--vn); }
+.day { display: grid; grid-template-columns: 92px 1fr; gap: 4px 16px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.day .date { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+.day .date b { display: block; color: var(--fg); font-weight: 500; }
+.day.has-photo { grid-template-columns: 92px 1fr 168px; }
+.day .shot { min-width: 0; }
+@media (max-width: 600px) {
+  .day.has-photo { grid-template-columns: 92px 1fr; }
+  .day .shot { grid-column: 2; max-width: 320px; }
+}
+.day .what { min-width: 0; display: grid; gap: 2px; }
+.day .place { font-weight: 600; }
+.day .place .code { font-family: var(--mono); font-size: 0.8rem; font-weight: 400; color: var(--c); margin-left: 6px; }
+.day p { color: var(--muted); font-size: 0.95rem; }
+.flag { font-size: 0.85rem; color: var(--c); }
+
+/* Call agenda */
+.agenda { counter-reset: q; display: grid; gap: 14px; padding: 0; margin: 0; list-style: none; }
+.agenda li { counter-increment: q; display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; }
+.agenda li::before { content: counter(q); font-family: var(--mono); font-size: 0.85rem; color: var(--muted); padding-top: 3px; }
+.agenda .q { font-weight: 600; }
+.agenda p { grid-column: 2; color: var(--muted); font-size: 0.95rem; }
+
+/* Alternatives */
+.alts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.alt { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.alt .tag { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
+.alt p { font-size: 0.93rem; color: var(--muted); }
+
+/* Book first */
+.book { display: grid; gap: 0; padding: 0; margin: 0; list-style: none; }
+.book li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.book li span:last-child { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); text-align: right; }
+@media (max-width: 480px) { .book li { grid-template-columns: 1fr; } .book li span:last-child { text-align: left; } }
+
+/* Group chat copy */
+.chat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
+.chat pre { margin: 0; white-space: pre-wrap; font-family: var(--body); font-size: 0.95rem; line-height: 1.5; }
+.chat-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+button { font: 600 0.9rem var(--body); color: var(--bg); background: var(--fg); border: 0; border-radius: 6px; padding: 9px 16px; cursor: pointer; }
+button:hover { opacity: 0.88; }
+#copy-status { font-size: 0.85rem; color: var(--muted); }
+
+.notes { font-size: 0.85rem; color: var(--muted); display: grid; gap: 8px; }
+.notes ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.notes h3 { font-family: var(--body); font-size: 0.85rem; font-weight: 600; color: var(--fg); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">btang · ryu · smay — Jan 2–16, 2027</div>
+    <h1>Thailand for the beach, Vietnam for the adventure</h1>
+    <p class="lede"><strong>smay's proposal for the call.</strong> Everything here is up for debate. The big questions for you two are near the bottom.</p>
+    <div class="hero">
+      <figure>
+        <img src="images/ko-yao-noi.jpg" width="960" height="640" alt="Limestone karst islands rising out of a calm, hazy Phang Nga Bay, seen from Ko Yao Noi">
+        <figcaption><i style="background:var(--th)"></i>Ko Yao Noi, Jan 7–8</figcaption>
+      </figure>
+      <figure>
+        <img src="images/hang-en.jpg" width="960" height="640" alt="The huge mouth of Hang En cave, opening onto green jungle, with a river and sandbank on the cave floor">
+        <figcaption><i style="background:var(--vn)"></i>Hang En cave, Jan 13–14</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <section aria-label="Route at a glance">
+    <div class="strip" role="img" aria-label="14 nights: Bangkok 3, Krabi 2, Ko Yao Noi 2, Hanoi 2, Ninh Binh 1, sleeper train 1, Hang En cave 1, Hue 2">
+      <div class="seg th" style="--n:3"><b>3</b><span>Bangkok</span></div>
+      <div class="seg th" style="--n:2"><b>2</b><span>Krabi</span></div>
+      <div class="seg th" style="--n:2"><b>2</b><span>Ko Yao Noi</span></div>
+      <div class="seg vn" style="--n:2"><b>2</b><span>Hanoi</span></div>
+      <div class="seg vn" style="--n:1"><b>1</b><span>Ninh Binh</span></div>
+      <div class="seg vn" style="--n:1"><b>1</b><span>Train</span></div>
+      <div class="seg vn" style="--n:1"><b>1</b><span>Cave</span></div>
+      <div class="seg vn" style="--n:2"><b>2</b><span>Huế</span></div>
+    </div>
+    <div class="strip-legend">
+      <span><i style="background:var(--th)"></i>Thailand, 7 nights: city, cliffs, then lazy beach</span>
+      <span><i style="background:var(--vn)"></i>Vietnam, 7 nights: boats, caves, history</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>What I'm after</h2>
+    <ul class="wants">
+      <li><b>Boats between cliffs</b><span>Railay in Thailand, Ninh Binh in Vietnam</span></li>
+      <li><b>2–3 lazy beach days in a row</b><span>Ko Yao Noi, quiet island, books</span></li>
+      <li><b>Real hiking</b><span>Hang En: 2-day trek, camp inside a cave</span></li>
+      <li><b>Temples and history</b><span>Ayutthaya, Hoa Lư, Huế's citadel</span></li>
+      <li><b>Street food</b><span>Bangkok and Hanoi, as much as possible</span></li>
+      <li><b>Backpacks only</b><span>No big luggage, so boats and trains stay easy</span></li>
+    </ul>
+  </section>
+
+  <section class="country th-scope">
+    <div class="country-head"><h2>Thailand</h2><span class="mono" style="color:var(--muted)">Sat Jan 2 → Sat Jan 9</span></div>
+
+    <div class="day has-photo"><div class="date"><b>Sat</b>Jan 2</div><div class="what">
+      <div class="place">Bangkok<span class="code">BKK</span></div>
+      <p>Land and recover. Chinatown (Yaowarat) street food at night. Optional: Muay Thai at Rajadamnern, where Saturday is the card aimed at visitors.</p></div>
+      <div class="shot"><img class="day-photo" src="images/bangkok-yaowarat.jpg" width="960" height="640" loading="lazy" alt="Yaowarat Road in Bangkok's Chinatown at night, packed with neon signs in Thai and Chinese"></div></div>
+
+    <div class="day has-photo"><div class="date"><b>Sun</b>Jan 3</div><div class="what">
+      <div class="place">Bangkok</div>
+      <p>Grand Palace and Wat Pho in the morning, then the ferry across to Wat Arun. Shoulders and knees covered.</p></div>
+      <div class="shot"><img class="day-photo" src="images/bangkok-wat-arun.jpg" width="960" height="640" loading="lazy" alt="An ornate white pavilion with an orange tiled roof and a tall spire, guarded by giant statues, on the grounds of Wat Arun"></div></div>
+
+    <div class="day has-photo"><div class="date"><b>Mon</b>Jan 4</div><div class="what">
+      <div class="place">Ayutthaya day trip</div>
+      <p>The old capital, about 1.5h north. Temple ruins all over the city. Back to Bangkok for dinner.</p></div>
+      <div class="shot"><img class="day-photo" src="images/ayutthaya.jpg" width="960" height="640" loading="lazy" alt="A seated Buddha in front of a crumbling red-brick prang at Wat Mahathat, Ayutthaya"></div></div>
+
+    <div class="day"><div class="date"><b>Tue</b>Jan 5</div><div class="what">
+      <div class="place">Krabi / Railay<span class="code">BKK → KBV</span></div>
+      <p>Fly south (~1h15), then a longtail to Railay. There's no road in. Sunset on Railay West.</p></div></div>
+
+    <div class="day has-photo"><div class="date"><b>Wed</b>Jan 6</div><div class="what">
+      <div class="place">Krabi / Railay</div>
+      <p>Tiger Cave Temple at sunrise (1,260 steps up). Then a boat day between the cliffs: Hong Islands or Four Islands.</p></div>
+      <div class="shot"><img class="day-photo" src="images/railay.jpg" width="960" height="640" loading="lazy" alt="Turquoise water between two tall limestone cliffs at Railay, with a beach and swimmers"></div></div>
+
+    <div class="day"><div class="date"><b>Thu</b>Jan 7</div><div class="what">
+      <div class="place">Ko Yao Noi</div>
+      <p>Boat from Krabi (~40 min). Beach, book, nothing else.</p></div></div>
+
+    <div class="day"><div class="date"><b>Fri</b>Jan 8</div><div class="what">
+      <div class="place">Ko Yao Noi</div>
+      <p>Beach, book. Kayak out to the karsts in Phang Nga Bay if we get restless.</p></div></div>
+
+    <div class="day"><div class="date"><b>Sat</b>Jan 9</div><div class="what">
+      <div class="place">To Hanoi<span class="code">HKT → HAN</span></div>
+      <p>Speedboat to Phuket (~30 min), fly to Hanoi. First phở that night.</p>
+      <div class="flag">VietJet launched a nonstop in 2023, but I couldn't confirm it still runs. If not, we connect through Bangkok.</div></div></div>
+  </section>
+
+  <section class="country vn-scope">
+    <div class="country-head"><h2>Vietnam</h2><span class="mono" style="color:var(--muted)">Sat Jan 9 → Sat Jan 16</span></div>
+
+    <div class="day has-photo"><div class="date"><b>Sun</b>Jan 10</div><div class="what">
+      <div class="place">Hanoi</div>
+      <p>Street food all day. Temple of Literature (Vietnam's first university, ~1,000 years old), Hoàn Kiếm Lake, Hỏa Lò Prison. Expect 15–20°C and grey.</p></div>
+      <div class="shot"><img class="day-photo" src="images/hanoi-street-food.jpg" width="960" height="640" loading="lazy" alt="A street vendor on a low plastic stool grilling snacks over charcoal on a Hanoi sidewalk"></div></div>
+
+    <div class="day has-photo"><div class="date"><b>Mon</b>Jan 11</div><div class="what">
+      <div class="place">Ninh Binh</div>
+      <p>About 2h south. Trang An: a rowboat through caves under the limestone cliffs. Hoa Lư, the ancient capital.</p></div>
+      <div class="shot"><img class="day-photo" src="images/ninh-binh.jpg" width="960" height="640" loading="lazy" alt="Rowboats on the river at Trang An, in front of a temple at the foot of jungle-covered karst cliffs"></div></div>
+
+    <div class="day"><div class="date"><b>Tue</b>Jan 12</div><div class="what">
+      <div class="place">Ninh Binh → sleeper train</div>
+      <p>Hang Múa at sunrise (~500 steps, big view). Bái Đính pagoda. Overnight sleeper train south to Đồng Hới.</p></div></div>
+
+    <div class="day"><div class="date"><b>Wed</b>Jan 13</div><div class="what">
+      <div class="place">Hang En, day 1</div>
+      <p>Jungle trek and river crossings, then camp on a beach inside the world's third-largest cave.</p>
+      <div class="flag">The operator may want us in Phong Nha the night before. Check before booking the train.</div></div></div>
+
+    <div class="day"><div class="date"><b>Thu</b>Jan 14</div><div class="what">
+      <div class="place">Hang En, day 2 → Huế</div>
+      <p>Trek out. Drive to Huế (~4h).</p></div></div>
+
+    <div class="day has-photo"><div class="date"><b>Fri</b>Jan 15</div><div class="what">
+      <div class="place">Huế</div>
+      <p>The old imperial capital: the citadel and the royal tombs along the Perfume River.</p></div>
+      <div class="shot"><img class="day-photo" src="images/hue.jpg" width="960" height="640" loading="lazy" alt="A red and yellow gate with a tiled roof and a drum tower inside the Imperial City of Huế"></div></div>
+
+    <div class="day"><div class="date"><b>Sat</b>Jan 16</div><div class="what">
+      <div class="place">Fly home<span class="code">HUI or DAD</span></div>
+      <p>From Huế, or Da Nang (~2–3h south), which has more international flights.</p></div></div>
+  </section>
+
+  <section>
+    <h2>Questions for the call</h2>
+    <ol class="agenda">
+      <li><span class="q">What's your one must-do?</span><p>If something you care about is missing, now's the time. Everything above can move.</p></li>
+      <li><span class="q">Are you in for camping in a cave?</span><p>Hang En is the anchor of Vietnam. It's about $333 each, groups max out at 16, and it runs on fixed days, so the rest of Vietnam fits around it. Cold and muddy in January.</p></li>
+      <li><span class="q">Okay with skipping Chiang Mai?</span><p>It's great for hiking and temples, but it would cost the beach days. I moved the hiking to Vietnam.</p></li>
+      <li><span class="q">What's your budget ceiling?</span><p>Say a number out loud so nobody's quietly stressed. Then pick how we split costs: log it in the repo, Splitwise, or a cash kitty.</p></li>
+      <li><span class="q">Same flights, or meet in Bangkok?</span><p>Also: is anyone extending the trip on either end?</p></li>
+      <li><span class="q">Fine with the cold north?</span><p>Hanoi and Hang En are 15–20°C and damp. One warm layer has to fit in the backpack along with the beach stuff.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>If you'd rather…</h2>
+    <div class="alts">
+      <div class="alt th-scope"><span class="tag">Thailand · more hiking</span><h3>Add Chiang Mai</h3><p>Bangkok 2 / Chiang Mai 3 / Krabi 2. Jungle trails, Doi Suthep, an elephant sanctuary. You lose Ko Yao Noi and the lazy stretch.</p></div>
+      <div class="alt th-scope"><span class="tag">Thailand · more beach</span><h3>Skip Krabi</h3><p>Bangkok 3 / Ko Yao Noi 4. Ko Yao Noi has its own boat trips into Phang Nga Bay, so the cliffs are still there. You lose Railay and Tiger Cave Temple.</p></div>
+      <div class="alt vn-scope"><span class="tag">Vietnam · slower</span><h3>Pu Luong trek, north only</h3><p>Hanoi → 3-day village trek with homestays → Ninh Binh → Hanoi. More hiking, less transit, cheaper. No caves, no Huế. The rice terraces are mostly bare in January.</p></div>
+      <div class="alt vn-scope"><span class="tag">Vietnam · bigger mountains</span><h3>Sapa instead of the cave</h3><p>The famous treks, plus Fansipan (3,143m). Colder and foggier, and it can drop near freezing at night.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Book first, once we agree</h2>
+    <p style="color:var(--muted)">We're about 12 weeks out, and January is peak season in both countries.</p>
+    <ul class="book">
+      <li><span>Check passports are valid through July 2027</span><span>this week</span></li>
+      <li><span>International flights: home → BKK, Thailand → HAN, Vietnam → home</span><span>ASAP</span></li>
+      <li><span>Hang En cave tour (small groups, fixed dates)</span><span>ASAP</span></li>
+      <li><span>Ko Yao Noi and Railay lodging</span><span>ASAP</span></li>
+      <li><span>Vietnam e-visas, only at evisa.gov.vn</span><span>~4 weeks out</span></li>
+      <li><span>Sleeper train Ninh Binh → Đồng Hới</span><span>~2–4 weeks out</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Send before the call</h2>
+    <div class="chat">
+      <pre id="chat-text">Trip pitch for tomorrow's call:
+
+Thailand (Jan 2–9): Bangkok 3 nights (temples, street food, Ayutthaya) → Krabi/Railay 2 (boats between cliffs, Tiger Cave Temple) → Ko Yao Noi 2 (beach + books)
+
+Vietnam (Jan 9–16): Hanoi 2 → Ninh Binh 1 (boat through the cliffs) → sleeper train → Hang En (2-day trek, camping inside a cave) → Huế 2 (imperial history) → fly home
+
+Backpacks only. Come with your one must-do, your budget ceiling, and whether you're in for camping in a cave.</pre>
+      <div class="chat-row"><button id="copy-btn" type="button">Copy message</button><span id="copy-status" aria-live="polite"></span></div>
+    </div>
+  </section>
+
+  <footer class="notes">
+    <div>Flight and ferry details come from third-party schedule sites and change often. Confirm with the airline or operator before booking.</div>
+    <ul>
+      <li><a href="https://oxalisadventure.com/tour/hang-en-cave-adventure/" target="_blank" rel="noopener">Oxalis: Hang En Cave Adventure</a></li>
+      <li><a href="https://oxalis.com.vn/5-reasons-to-unearth-hang-en-in-spring/" target="_blank" rel="noopener">Oxalis: Hang En by season</a></li>
+      <li><a href="https://theinvestor.vn/vietjet-launches-first-direct-route-connecting-hanoi-to-phuket-d5041.html" target="_blank" rel="noopener">VietJet's 2023 Hanoi–Phuket launch</a></li>
+      <li><a href="https://islaguru.com/articles/how-to-get-to-koh-yao-noi" target="_blank" rel="noopener">Getting to Ko Yao Noi</a></li>
+      <li><a href="https://muaythaistadiums.com/rajadamnern-muay-thai-schedule/" target="_blank" rel="noopener">Rajadamnern fight schedule</a></li>
+    </ul>
+    <h3>Photos, all from Wikimedia Commons</h3>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Koh_Yao_Noi,_Limestone_formations_in_Phang_Nga_Bay,_Thailand.jpg" target="_blank" rel="noopener">Ko Yao Noi</a> by Vyacheslav Argenberg, CC BY 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Hang_%C3%89n_Cave_-_201505_-_JB.jpg" target="_blank" rel="noopener">Hang En cave</a> by Jérémie B., CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Yaowarat_at_night_(32455695783).jpg" target="_blank" rel="noopener">Yaowarat at night</a> by Ninara, CC BY 2.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg" target="_blank" rel="noopener">Wat Arun</a> by Diego Delso, CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Templo_Mahathat,_Ayutthaya,_Tailandia,_2013-08-23,_DD_06.jpg" target="_blank" rel="noopener">Wat Mahathat, Ayutthaya</a> by Diego Delso, CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Railay,_Krabi,_Thailand.jpg" target="_blank" rel="noopener">Railay</a> by Vyacheslav Argenberg, CC BY 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Street_food_-_Hanoi_(15657896380).jpg" target="_blank" rel="noopener">Hanoi street food</a> by Esin Üstün, CC BY 2.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_20240202_1410_5232.jpg" target="_blank" rel="noopener">Trang An, Ninh Binh</a> by Jakub Hałun, CC BY 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg" target="_blank" rel="noopener">Imperial City, Huế</a> by Supanut Arunoprayote, CC BY 4.0</li>
+    </ul>
+  </footer>
+
+</div>
+
+<script>
+document.getElementById('copy-btn').addEventListener('click', function () {
+  var text = document.getElementById('chat-text').textContent;
+  var status = document.getElementById('copy-status');
+  function fallback() {
+    var range = document.createRange();
+    range.selectNodeContents(document.getElementById('chat-text'));
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    status.textContent = 'Text selected. Press Ctrl/Cmd + C to copy.';
+  }
+  try {
+    navigator.clipboard.writeText(text).then(function () {
+      status.textContent = 'Copied';
+    }, fallback);
+  } catch (e) { fallback(); }
+});
+</script>
+
+</html>
