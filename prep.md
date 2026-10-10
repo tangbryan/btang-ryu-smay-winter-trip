@@ -15,7 +15,7 @@ The order matters. Each of these unlocks the next, so work top to bottom.
 
 | # | Flight | Target date to book by | btang | ryu | smay |
 |---|--------|------------------------|:-----:|:---:|:----:|
-| 1 | **Home → Bangkok (BKK)**, arrive Jan 2 | | [ ] | [ ] | [ ] |
+| 1 | **Home → Bangkok (BKK)**, arrive Jan 2 | | [ ] | [ ] | [x] |
 | 2 | **Thailand → Vietnam**, Jan 9 | after the Vietnam route is picked | [ ] | [ ] | [ ] |
 | 3 | **Vietnam → home**, Jan 16 | | [ ] | [ ] | [ ] |
 
@@ -31,6 +31,28 @@ The order matters. Each of these unlocks the next, so work top to bottom.
 | Home → BKK |  |  |  |
 | TH → VN, Jan 9 |  |  |  |
 | VN → home, Jan 16 |  |  |  |
+
+#### Flight details
+
+Only ordinary itinerary details belong here. Keep booking codes, ticket numbers,
+passport/payment details, and booking links somewhere private.
+
+##### Sean
+
+**Home → Bangkok (BKK)** — booked, arriving **Jan 3** in Bangkok local time
+(not Jan 2).
+
+| Segment | Airline / flight | Depart | Arrive | Duration |
+|---------|------------------|--------|--------|----------|
+| Washington Dulles (IAD) → Abu Dhabi (AUH) | Etihad EY6 | Jan 2, 2027 at 14:25 EST (UTC-05:00), local time | Jan 3, 2027 at 12:15 Gulf Standard Time (UTC+04:00), local time, Terminal A | 12h 50m |
+| Abu Dhabi (AUH) → Bangkok Suvarnabhumi (BKK) | Etihad EY400 | Jan 3, 2027 at 14:20 Gulf Standard Time (UTC+04:00), local time | Jan 3, 2027 at 23:40 Indochina Time (UTC+07:00), local time | 6h 20m |
+
+- Abu Dhabi layover: 2h 05m
+- Total trip time: 21h 15m
+- Fare: Economy Basic
+- Verification note: latest September 29 airline and booking-agent revisions
+  verified against full emails; no later changes found as of October 10.
+- Vietnam and return flights: not found / not confirmed yet.
 
 ### 1b. In-country transport
 
