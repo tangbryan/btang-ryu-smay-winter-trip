@@ -16,14 +16,14 @@ The order matters. Each of these unlocks the next, so work top to bottom.
 | # | Flight | Target date to book by | btang | ryu | smay |
 |---|--------|------------------------|:-----:|:---:|:----:|
 | 1 | **Home → Bangkok (BKK)**: ryu lands Jan 1, btang Jan 2, smay Jan 3 | | [ ] | [ ] | [x] |
-| 2 | **Chiang Mai (CNX) → Ho Chi Minh City (SGN)**, Mon Jan 11 | soon: the nonstop only runs 4×/week | [ ] | [ ] | [ ] |
+| 2 | **Chiang Mai (CNX) → Ho Chi Minh City (SGN)**, Mon Jan 11: **btang books for all three** | soon: the nonstop only runs 4×/week | [ ] | [ ] | [ ] |
 | 3 | **Ho Chi Minh City (SGN) → home**, Jan 16 | | [ ] | [ ] | [ ] |
 
 - [x] Arrival days agreed (separate flights): **ryu Jan 1 · btang Jan 2 · smay Jan 3**
 - [ ] Confirmation numbers pasted into the table below
 - [ ] Seats selected / bags paid for
 - [ ] Someone has checked whether a multi-city / open-jaw ticket beats three one-ways
-- [ ] Jan 11 decided: VietJet nonstop CNX 16:30 → SGN 18:45 (runs Mon/Wed/Fri/Sun), or a morning flight via Bangkok
+- [ ] Jan 11 decided: VietJet nonstop CNX 16:30 → SGN 18:45 (runs Mon/Wed/Fri/Sun), or a morning flight via Bangkok. btang books once we pick
 
 **Confirmations — paste PNRs here so nobody's digging through email at the airport:**
 
@@ -57,12 +57,14 @@ passport/payment details, and booking links somewhere private.
 
 ### 1b. In-country transport
 
-Route is set: Bangkok → Krabi → Chiang Mai → Ho Chi Minh City.
+Route is set: Bangkok → Krabi → Chiang Mai → Ho Chi Minh City. Whoever books a
+flight books it for all three, and the other two pay them back. Log it in [budget.md](budget.md).
 
 | What | When | Who books | Bought? |
 |------|------|-----------|:-------:|
-| Flight Bangkok → Krabi (KBV) | Mon Jan 4 |  | [ ] |
-| Flight Krabi (KBV) → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia | Fri Jan 8 |  | [ ] |
+| Flight Bangkok → Krabi (KBV) | Mon Jan 4 | **ryu** | [ ] |
+| Flight Krabi (KBV) → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia | Fri Jan 8 | **smay** | [ ] |
+| Flight Chiang Mai (CNX) → Ho Chi Minh City (SGN), see 1a above | Mon Jan 11 | **btang** | [ ] |
 | Krabi airport → Ao Nang / Railay | Jan 4 |  | [ ] |
 | Mekong / Cu Chi day trips (if pre-booking) | Jan 12–15 |  | [ ] |
 | Airport transfer into Bangkok: ryu, Jan 1 | Jan 1 | ryu | [ ] |

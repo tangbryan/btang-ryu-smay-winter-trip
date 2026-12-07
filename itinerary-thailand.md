@@ -4,12 +4,12 @@
 
 ## The route
 
-| Stop | Dates | Nights | Getting there |
-|------|-------|-------:|---------------|
-| **Bangkok** | arrivals → Mon Jan 4 | ryu 3 · btang 2 · smay 1 | Everyone flies in separately (below) |
-| **Krabi** | Mon Jan 4 → Fri Jan 8 | 4 | Fly Bangkok → Krabi (KBV), ~1h15 |
-| **Chiang Mai** | Fri Jan 8 → Mon Jan 11 | 3 | Fly Krabi → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia |
-| → **Ho Chi Minh City** | Mon Jan 11 | — | Fly CNX → SGN. Continues in [itinerary-vietnam.md](itinerary-vietnam.md) |
+| Stop | Dates | Nights | Getting there | Flight booked by |
+|------|-------|-------:|---------------|------------------|
+| **Bangkok** | arrivals → Mon Jan 4 | ryu 3 · btang 2 · smay 1 | Everyone flies in separately (below) | each of us |
+| **Krabi** | Mon Jan 4 → Fri Jan 8 | 4 | Fly Bangkok → Krabi (KBV), ~1h15 | **ryu** |
+| **Chiang Mai** | Fri Jan 8 → Mon Jan 11 | 3 | Fly Krabi → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia | **smay** |
+| → **Ho Chi Minh City** | Mon Jan 11 | — | Fly CNX → SGN. Continues in [itinerary-vietnam.md](itinerary-vietnam.md) | **btang** |
 
 **Arrivals in Bangkok:**
 
@@ -55,10 +55,10 @@ mornings are cool, so bring a light layer.
 
 ## Decisions still open
 
-- [ ] Bangkok → Krabi flight: what time on Jan 4, and from which Bangkok airport (BKK or DMK, depending on airline)
+- [ ] Bangkok → Krabi flight (**ryu** books): what time on Jan 4, and from which Bangkok airport (BKK or DMK, depending on airline)
 - [ ] Krabi base: Ao Nang or Railay
-- [ ] Krabi → Chiang Mai flight booked (Jan 8)
-- [ ] Chiang Mai → Ho Chi Minh City on Jan 11: 16:30 nonstop, or morning via Bangkok
+- [ ] Krabi → Chiang Mai flight booked (Jan 8, **smay** books)
+- [ ] Chiang Mai → Ho Chi Minh City on Jan 11 (**btang** books): 16:30 nonstop, or morning via Bangkok
 - [ ] Lodging booked for every night below
 - [ ] One "splurge" activity we all agree on
 
@@ -138,7 +138,7 @@ mornings are cool, so bring a light layer.
 
 **Food ideas:**
 
-**Getting around:** Fly Bangkok → Krabi (KBV), ~1h15. Then a taxi to Ao Nang, or a longtail to Railay.
+**Getting around:** Fly Bangkok → Krabi (KBV), ~1h15 (ryu books). Then a taxi to Ao Nang, or a longtail to Railay.
 
 **Notes:**
 
@@ -210,7 +210,7 @@ mornings are cool, so bring a light layer.
 
 **Food ideas:**
 
-**Getting around:** Fly KBV → CNX, ~2h nonstop (Thai AirAsia).
+**Getting around:** Fly KBV → CNX, ~2h nonstop on Thai AirAsia (smay books).
 
 **Notes:**
 
@@ -264,7 +264,7 @@ mornings are cool, so bring a light layer.
 
 **Food ideas:**
 
-**Getting around:** Fly CNX → SGN. The nonstop leaves 16:30 and lands 18:45; a morning departure connects via Bangkok. See the note at the top.
+**Getting around:** Fly CNX → SGN (btang books). The nonstop leaves 16:30 and lands 18:45; a morning departure connects via Bangkok. See the note at the top.
 
 **Notes:** This day appears in both files. Plan it here; the Vietnam file picks up once we land.
 
