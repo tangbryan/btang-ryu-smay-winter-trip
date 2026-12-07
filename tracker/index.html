@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Who owes who · Winter Trip 2027</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f1b2d">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💸</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div>
+        <a class="back" href="https://github.com/tangbryan/btang-ryu-smay-winter-trip">← trip repo</a>
+        <h1>Who owes who</h1>
+        <p class="sub">btang · ryu · smay — Thailand + Vietnam, Jan 2027</p>
+      </div>
+      <div class="top-actions">
+        <span id="sync" class="pill" role="status" aria-live="polite">loading…</span>
+        <button id="account-btn" class="btn ghost small" type="button">Connect</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="banner" class="banner hidden" role="alert"></div>
+
+    <section aria-labelledby="bal-h">
+      <h2 id="bal-h" class="section-h">Balances <span class="hint">in USD</span></h2>
+      <div id="balances" class="cards"></div>
+    </section>
+
+    <section aria-labelledby="settle-h" class="panel">
+      <h2 id="settle-h" class="section-h">Settle up</h2>
+      <div id="settle"></div>
+    </section>
+
+    <section aria-labelledby="log-h">
+      <div class="log-head">
+        <h2 id="log-h" class="section-h">Log</h2>
+        <div id="filters" class="chips" role="group" aria-label="Filter by person"></div>
+      </div>
+      <div id="categories" class="cat-bar"></div>
+      <ol id="entries" class="entries"></ol>
+    </section>
+
+    <footer class="foot">
+      <p>Every change is a commit to
+        <a href="https://github.com/tangbryan/btang-ryu-smay-winter-trip/commits/main/tracker/expenses.json">tracker/expenses.json</a>,
+        so the full history (and an undo) is always there.</p>
+      <p><button id="rates-btn" class="link" type="button">Default exchange rates</button> ·
+        <a href="https://github.com/tangbryan/btang-ryu-smay-winter-trip/blob/main/tracker/README.md">How this works</a></p>
+    </footer>
+  </main>
+
+  <button id="add-btn" class="fab" type="button" aria-label="Add expense">＋ Add</button>
+
+  <!-- Add / edit entry -->
+  <dialog id="entry-dlg" aria-labelledby="entry-h">
+    <form id="entry-form" method="dialog" novalidate>
+      <div class="dlg-head">
+        <h2 id="entry-h">Add expense</h2>
+        <button class="x" type="button" data-close aria-label="Close">×</button>
+      </div>
+
+      <div class="seg" role="radiogroup" aria-label="Entry type">
+        <label><input type="radio" name="type" value="expense" checked> Expense</label>
+        <label><input type="radio" name="type" value="payment"> Paying someone back</label>
+      </div>
+
+      <div class="only-expense">
+        <label class="field">What for
+          <input name="description" maxlength="120" autocomplete="off" placeholder="Krabi hotel, 4 nights">
+        </label>
+      </div>
+
+      <div class="row">
+        <label class="field grow">Amount
+          <input name="amount" inputmode="decimal" autocomplete="off" placeholder="0">
+        </label>
+        <label class="field">Currency
+          <select name="currency"></select>
+        </label>
+      </div>
+      <label class="field rate-field">Rate <span class="hint">1 USD =</span>
+        <span class="rate-row"><input name="rate" inputmode="decimal" autocomplete="off"> <span id="rate-unit"></span></span>
+        <span id="usd-preview" class="hint"></span>
+      </label>
+
+      <div class="row">
+        <label class="field grow">Date
+          <input name="date" type="date">
+        </label>
+        <label class="field grow only-expense">Category
+          <select name="category"></select>
+        </label>
+      </div>
+
+      <div class="only-expense">
+        <label class="field">Paid by <select name="paidBy"></select></label>
+        <fieldset class="field">
+          <legend>Split between</legend>
+          <div class="seg small" role="radiogroup" aria-label="Split method">
+            <label><input type="radio" name="splitMode" value="equal" checked> Evenly</label>
+            <label><input type="radio" name="splitMode" value="exact"> Custom amounts</label>
+          </div>
+          <div id="split-equal" class="checks"></div>
+          <div id="split-exact" class="exact hidden"></div>
+          <p id="split-remaining" class="hint"></p>
+        </fieldset>
+      </div>
+
+      <div class="only-payment hidden">
+        <div class="row">
+          <label class="field grow">From <select name="from"></select></label>
+          <label class="field grow">To <select name="to"></select></label>
+        </div>
+        <label class="field">Note <input name="note" maxlength="120" autocomplete="off" placeholder="Venmo, cash…"></label>
+      </div>
+
+      <ul id="form-errors" class="errors" role="alert"></ul>
+      <div class="dlg-actions">
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+        <button id="entry-submit" class="btn primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Connect GitHub -->
+  <dialog id="connect-dlg" aria-labelledby="connect-h">
+    <form id="connect-form" method="dialog">
+      <div class="dlg-head">
+        <h2 id="connect-h">Connect GitHub</h2>
+        <button class="x" type="button" data-close aria-label="Close">×</button>
+      </div>
+      <p>Anyone can <em>view</em> this page. To add or edit entries, paste a GitHub token once. It stays in this browser only.</p>
+      <ol class="steps">
+        <li>Open <a href="https://github.com/settings/tokens/new?scopes=public_repo&description=winter-trip-tracker" target="_blank" rel="noopener">GitHub → new token (classic)</a>. The link pre-fills the name and the <code>public_repo</code> scope.</li>
+        <li>Set <b>Expiration</b> to a date after the trip (Feb 2027 or so).</li>
+        <li>Click <b>Generate token</b>, copy it, and paste it below.</li>
+      </ol>
+      <label class="field">Token
+        <input name="token" type="password" autocomplete="off" spellcheck="false" placeholder="ghp_…">
+      </label>
+      <ul id="connect-errors" class="errors" role="alert"></ul>
+      <div class="dlg-actions">
+        <button id="disconnect" class="btn ghost hidden" type="button">Disconnect</button>
+        <button class="btn primary" type="submit">Connect</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Default rates -->
+  <dialog id="rates-dlg" aria-labelledby="rates-h">
+    <form id="rates-form" method="dialog">
+      <div class="dlg-head">
+        <h2 id="rates-h">Default exchange rates</h2>
+        <button class="x" type="button" data-close aria-label="Close">×</button>
+      </div>
+      <p class="hint">These pre-fill new entries. Each saved entry keeps its own rate, so changing these never rewrites past entries. For card charges, the rate on your statement is the most accurate.</p>
+      <div id="rates-fields"></div>
+      <ul id="rates-errors" class="errors" role="alert"></ul>
+      <div class="dlg-actions">
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+        <button class="btn primary" type="submit">Save rates</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -4,6 +4,8 @@
 **Vietnam:** Mon Jan 11 → Sat Jan 16, 2027
 **Who:** btang, ryu, smay
 
+**💸 [Payment tracker: who owes who →](https://tangbryan.github.io/btang-ryu-smay-winter-trip/tracker/)**
+
 **Route:** Bangkok → Krabi (Jan 4–8) → Chiang Mai (Jan 8–11) → Ho Chi Minh City (Jan 11–16)
 
 **Landing in Bangkok:**
@@ -26,7 +28,8 @@ Two weeks, two countries, and one Monday (Jan 11) when we fly from Chiang Mai to
 | [packing.md](packing.md) | What to bring, split into shared and personal |
 | [itinerary-thailand.md](itinerary-thailand.md) | Jan 1–11: Bangkok, Krabi, Chiang Mai, day by day |
 | [itinerary-vietnam.md](itinerary-vietnam.md) | Jan 11–16: Ho Chi Minh City, day by day |
-| [budget.md](budget.md) | Targets, shared expense log, who owes who |
+| [budget.md](budget.md) | Per-person targets and the money rules |
+| [**Payment tracker**](https://tangbryan.github.io/btang-ryu-smay-winter-trip/tracker/) | Log shared costs, see balances, settle up ([how it works](tracker/README.md)) |
 
 ---
 

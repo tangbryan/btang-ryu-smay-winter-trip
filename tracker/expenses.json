@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "people": ["btang", "ryu", "smay"],
+  "baseCurrency": "USD",
+  "rates": { "USD": 1, "THB": 32.5, "VND": 26000 },
+  "entries": []
+}

@@ -1,6 +1,6 @@
 # 💸 Budget
 
-[← back to README](README.md) · [prep](prep.md)
+[← back to README](README.md) · [prep](prep.md) · **[💸 payment tracker](https://tangbryan.github.io/btang-ryu-smay-winter-trip/tracker/)**
 
 ---
 
@@ -9,7 +9,7 @@
 Decide this **before** we land, not while standing at a food stall.
 
 - [ ] We've agreed on how shared costs get settled — pick one:
-  - **A. Log it here, settle at the end.** Free, transparent, needs discipline. This file is set up for it.
+  - **A. Log it, settle at the end.** Free and transparent. The [payment tracker](https://tangbryan.github.io/btang-ryu-smay-winter-trip/tracker/) does the math, handles THB/VND, and works on a phone.
   - **B. A splitting app** (Splitwise, Tricount). Less friction day to day; this file then just holds the targets.
   - **C. Kitty.** Everyone throws in the same amount of cash up front, one person spends from it, top up when it runs dry. Easiest for street food and taxis.
 - [ ] We've agreed what counts as "shared" (lodging, transport, group meals?) vs. personal
@@ -40,33 +40,11 @@ Rough planning numbers, not quotes — replace with real figures as we book.
 
 ---
 
-## Shared expense log
+## Shared expense log & running tally
 
-Add a row whenever one of us pays for something the group used. **Split** is who
-it's divided between — usually all three, sometimes not.
-
-| Date | What | Who paid | Amount | Currency | Split between | Settled? |
-|------|------|----------|-------:|----------|---------------|:--------:|
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-|  |  |  |  |  |  | [ ] |
-
----
-
-## Running tally
-
-Update whenever someone can be bothered. Positive = the group owes them.
-
-| | Paid out | Owes | Net |
-|--|---------:|-----:|----:|
-| btang | | | |
-| ryu | | | |
-| smay | | | |
+Moved to the **[payment tracker](https://tangbryan.github.io/btang-ryu-smay-winter-trip/tracker/)**.
+Add an entry whenever one of us pays for something the group used. It works out
+balances and the fewest transfers to settle up. ([How it works](tracker/README.md))
 
 **Settle-up at the end:**
 
