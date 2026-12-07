@@ -1,8 +1,17 @@
-# 🇹🇭 Thailand — Sat Jan 2 → Sat Jan 9, 2027
+# 🇹🇭 Thailand — Fri Jan 1 → Sat Jan 9, 2027
 
 [← back to README](README.md) · [Vietnam →](itinerary-vietnam.md) · [prep](prep.md) · [budget](budget.md)
 
-**8 days on the ground.** Jan 9 is the handover day — it appears at the bottom of
+**Staggered arrivals in Bangkok:**
+
+- **ryu** lands Fri Jan 1
+- **btang** lands Sat Jan 2
+- **smay** lands Sun Jan 3 at 23:40
+
+That means **Mon Jan 4 is the first full day with all three of us.** Jan 1–3 are
+for whoever has landed. Don't schedule anything there that smay would hate to miss.
+
+Jan 9 is the handover day — it appears at the bottom of
 this file and again at the top of the Vietnam one. Only fill it in once (here).
 
 ---
@@ -10,6 +19,13 @@ this file and again at the top of the Vietnam one. Only fill it in once (here).
 ## Route options
 
 Pick one, or frankenstein your own. Delete this whole section once we've decided.
+
+> **Arrival check:** smay isn't in Bangkok until late Jan 3. Whichever route we
+> pick, the Bangkok days that count for all three start Jan 4. Option B and C
+> leave Bangkok on Jan 4, which gives smay almost no Bangkok. Either push the
+> first move to Jan 5, or let ryu and btang do Bangkok on Jan 1–3 while smay
+> sees it another time.
+
 Thailand's domestic flights are cheap (~$40–70 BKK→CNX or BKK→Krabi, ~1h15),
 so a two- or three-base trip is realistic in 8 days. Overnight trains and buses
 save a hotel night but eat a morning.
@@ -62,7 +78,29 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 1 — Sat Jan 2  ·  arrival
+## Day 0 — Fri Jan 1  ·  ryu lands (solo)
+
+**Who's here:** ryu · **Lands:** _time TBD_
+
+**Base:** Bangkok · **Lodging:** _TBD_ · **Booked:** [ ]
+
+| Time | Plan | Cost | Booked? |
+|------|------|------|---------|
+| Morning   |  |  | [ ] |
+| Afternoon |  |  | [ ] |
+| Evening   |  |  | [ ] |
+
+**Food ideas:**
+
+**Getting around:**
+
+**Notes:** New Year's Day, so some places may keep holiday hours.
+
+---
+
+## Day 1 — Sat Jan 2  ·  btang lands
+
+**Who's here:** ryu, btang · **btang lands:** _time TBD_
 
 **Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
 
@@ -80,7 +118,9 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 2 — Sun Jan 3
+## Day 2 — Sun Jan 3  ·  smay lands 23:40
+
+**Who's here:** ryu, btang (smay lands at BKK 23:40 on Etihad EY400 and goes straight to the hotel)
 
 **Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
 
@@ -98,7 +138,7 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 3 — Mon Jan 4
+## Day 3 — Mon Jan 4  ·  first full day, all three
 
 **Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
 

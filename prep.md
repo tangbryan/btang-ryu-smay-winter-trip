@@ -15,11 +15,11 @@ The order matters. Each of these unlocks the next, so work top to bottom.
 
 | # | Flight | Target date to book by | btang | ryu | smay |
 |---|--------|------------------------|:-----:|:---:|:----:|
-| 1 | **Home → Bangkok (BKK)**, arrive Jan 2 | | [ ] | [ ] | [x] |
+| 1 | **Home → Bangkok (BKK)**: ryu lands Jan 1, btang Jan 2, smay Jan 3 | | [ ] | [ ] | [x] |
 | 2 | **Thailand → Vietnam**, Jan 9 | after the Vietnam route is picked | [ ] | [ ] | [ ] |
 | 3 | **Vietnam → home**, Jan 16 | | [ ] | [ ] | [ ] |
 
-- [ ] We've all agreed on the same outbound flight (or at least the same arrival day)
+- [x] Arrival days agreed (separate flights): **ryu Jan 1 · btang Jan 2 · smay Jan 3**
 - [ ] Confirmation numbers pasted into the table below
 - [ ] Seats selected / bags paid for
 - [ ] Someone has checked whether a multi-city / open-jaw ticket beats three one-ways
@@ -64,7 +64,10 @@ Fill in once the routes in [Thailand](itinerary-thailand.md) and [Vietnam](itine
 | Thailand internal flight/train #2 |  |  | [ ] |
 | Vietnam internal flight/train #1 |  |  | [ ] |
 | Vietnam internal flight/train #2 |  |  | [ ] |
-| Airport transfers (both arrivals) |  |  | [ ] |
+| Airport transfer into Bangkok: ryu, Jan 1 | Jan 1 | ryu | [ ] |
+| Airport transfer into Bangkok: btang, Jan 2 | Jan 2 | btang | [ ] |
+| Airport transfer into Bangkok: smay, Jan 3 at 23:40 (late; prebook) | Jan 3 | smay | [ ] |
+| Airport transfer into Vietnam, Jan 9 (all three) | Jan 9 |  | [ ] |
 
 ### 1c. Lodging
 
@@ -72,12 +75,14 @@ One of us books each place and the other two pay them back — log it in [budget
 
 | Nights | City | Who books | Booked? | Link / confirmation |
 |--------|------|-----------|:-------:|---------------------|
-| Jan 2–? |  |  | [ ] |  |
+| Jan 1–2 | Bangkok | ryu (solo night; same place as the group if possible) | [ ] |  |
+| Jan 2–? | Bangkok |  | [ ] |  |
 | Jan ?–9 |  |  | [ ] |  |
 | Jan 9–? |  |  | [ ] |  |
 | Jan ?–16 |  |  | [ ] |  |
 
-- [ ] Every night from Jan 2 to Jan 16 has a bed assigned to it
+- [ ] Every night from Jan 1 to Jan 16 has a bed assigned to it (ryu from Jan 1, btang from Jan 2, smay from Jan 3)
+- [ ] Jan 2–3 booking lets smay check in close to midnight on Jan 3
 - [ ] Cancellation deadlines noted somewhere we'll actually see them
 
 ### 1d. Tours & activities worth pre-booking
