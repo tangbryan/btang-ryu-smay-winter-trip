@@ -37,11 +37,11 @@ block under your own name and tick your own).
 - [ ] Some USD cash to exchange
 - [ ] Printed copies of flight and lodging confirmations
 
-**Clothes** — it's ~30°C and humid in southern Thailand, but northern Vietnam in January is genuinely cold (~15°C) and damp. Pack for both.
+**Clothes:** Bangkok, Krabi and Ho Chi Minh City are all ~30°C. Chiang Mai is warm in the day but cool in the early morning and at night (can dip to ~15°C).
 - [ ] 7–8 light tops
 - [ ] 2–3 shorts
 - [ ] 1–2 long trousers (also needed for temples)
-- [ ] Layers: fleece or light puffer + packable rain jacket — **for Hanoi/Sapa, not optional**
+- [ ] One light layer (fleece or long-sleeve) for Chiang Mai mornings and Doi Suthep
 - [ ] Modest top covering shoulders (temple dress code)
 - [ ] Swimwear
 - [ ] Underwear/socks for ~8 days (we'll do laundry once)
@@ -90,7 +90,7 @@ the airport.
 
 ## Buying there instead
 
-Cheap and easy to pick up in Bangkok or Hanoi rather than hauling from home.
+Cheap and easy to pick up in Bangkok or Ho Chi Minh City rather than hauling from home.
 
 - Toiletries, sunscreen, flip-flops, cheap umbrella, extra t-shirts
 -

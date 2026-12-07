@@ -16,20 +16,21 @@ The order matters. Each of these unlocks the next, so work top to bottom.
 | # | Flight | Target date to book by | btang | ryu | smay |
 |---|--------|------------------------|:-----:|:---:|:----:|
 | 1 | **Home → Bangkok (BKK)**: ryu lands Jan 1, btang Jan 2, smay Jan 3 | | [ ] | [ ] | [x] |
-| 2 | **Thailand → Vietnam**, Jan 9 | after the Vietnam route is picked | [ ] | [ ] | [ ] |
-| 3 | **Vietnam → home**, Jan 16 | | [ ] | [ ] | [ ] |
+| 2 | **Chiang Mai (CNX) → Ho Chi Minh City (SGN)**, Mon Jan 11 | soon: the nonstop only runs 4×/week | [ ] | [ ] | [ ] |
+| 3 | **Ho Chi Minh City (SGN) → home**, Jan 16 | | [ ] | [ ] | [ ] |
 
 - [x] Arrival days agreed (separate flights): **ryu Jan 1 · btang Jan 2 · smay Jan 3**
 - [ ] Confirmation numbers pasted into the table below
 - [ ] Seats selected / bags paid for
 - [ ] Someone has checked whether a multi-city / open-jaw ticket beats three one-ways
+- [ ] Jan 11 decided: VietJet nonstop CNX 16:30 → SGN 18:45 (runs Mon/Wed/Fri/Sun), or a morning flight via Bangkok
 
 **Confirmations — paste PNRs here so nobody's digging through email at the airport:**
 
 | Flight | btang | ryu | smay |
 |--------|-------|-----|------|
 | Home → BKK |  |  |  |
-| TH → VN, Jan 9 |  |  |  |
+| CNX → SGN, Jan 11 |  |  |  |
 | VN → home, Jan 16 |  |  |  |
 
 #### Flight details
@@ -56,18 +57,18 @@ passport/payment details, and booking links somewhere private.
 
 ### 1b. In-country transport
 
-Fill in once the routes in [Thailand](itinerary-thailand.md) and [Vietnam](itinerary-vietnam.md) are decided.
+Route is set: Bangkok → Krabi → Chiang Mai → Ho Chi Minh City.
 
 | What | When | Who books | Bought? |
 |------|------|-----------|:-------:|
-| Thailand internal flight/train #1 |  |  | [ ] |
-| Thailand internal flight/train #2 |  |  | [ ] |
-| Vietnam internal flight/train #1 |  |  | [ ] |
-| Vietnam internal flight/train #2 |  |  | [ ] |
+| Flight Bangkok → Krabi (KBV) | Mon Jan 4 |  | [ ] |
+| Flight Krabi (KBV) → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia | Fri Jan 8 |  | [ ] |
+| Krabi airport → Ao Nang / Railay | Jan 4 |  | [ ] |
+| Mekong / Cu Chi day trips (if pre-booking) | Jan 12–15 |  | [ ] |
 | Airport transfer into Bangkok: ryu, Jan 1 | Jan 1 | ryu | [ ] |
 | Airport transfer into Bangkok: btang, Jan 2 | Jan 2 | btang | [ ] |
 | Airport transfer into Bangkok: smay, Jan 3 at 23:40 (late; prebook) | Jan 3 | smay | [ ] |
-| Airport transfer into Vietnam, Jan 9 (all three) | Jan 9 |  | [ ] |
+| Airport transfer SGN → hotel, Ho Chi Minh City (all three) | Jan 11 |  | [ ] |
 
 ### 1c. Lodging
 
@@ -76,10 +77,10 @@ One of us books each place and the other two pay them back — log it in [budget
 | Nights | City | Who books | Booked? | Link / confirmation |
 |--------|------|-----------|:-------:|---------------------|
 | Jan 1–2 | Bangkok | ryu (solo night; same place as the group if possible) | [ ] |  |
-| Jan 2–? | Bangkok |  | [ ] |  |
-| Jan ?–9 |  |  | [ ] |  |
-| Jan 9–? |  |  | [ ] |  |
-| Jan ?–16 |  |  | [ ] |  |
+| Jan 2–4 | Bangkok |  | [ ] |  |
+| Jan 4–8 | Krabi (Ao Nang or Railay) |  | [ ] |  |
+| Jan 8–11 | Chiang Mai |  | [ ] |  |
+| Jan 11–16 | Ho Chi Minh City |  | [ ] |  |
 
 - [ ] Every night from Jan 1 to Jan 16 has a bed assigned to it (ryu from Jan 1, btang from Jan 2, smay from Jan 3)
 - [ ] Jan 2–3 booking lets smay check in close to midnight on Jan 3
@@ -111,7 +112,7 @@ season in both countries.
 | At least 2 blank visa pages | [ ] | [ ] | [ ] |
 | Passport renewed if needed (do this **first** — it gates everything) | [ ] | [ ] | [ ] |
 | Thailand entry requirement checked for my passport | [ ] | [ ] | [ ] |
-| Vietnam e-visa applied for (allow ~3–5 business days, apply ~4+ weeks out) | [ ] | [ ] | [ ] |
+| Vietnam e-visa applied for: start date **Jan 11**, entry **Tan Son Nhat (SGN)**. Allow ~3–5 business days, apply ~4+ weeks out | [ ] | [ ] | [ ] |
 | Vietnam e-visa **approved and downloaded** | [ ] | [ ] | [ ] |
 | Printed copy of e-visa in carry-on (some airlines ask at check-in) | [ ] | [ ] | [ ] |
 | Proof of onward travel saved to phone | [ ] | [ ] | [ ] |

@@ -1,73 +1,65 @@
-# 🇻🇳 Vietnam — Sat Jan 9 → Sat Jan 16, 2027
+# 🇻🇳 Vietnam — Mon Jan 11 → Sat Jan 16, 2027
 
 [← back to README](README.md) · [← Thailand](itinerary-thailand.md) · [prep](prep.md) · [budget](budget.md)
 
-**8 days on the ground.** Jan 9 is the handover day, shared with the last day of
-the Thailand file — plan it there, not here.
+## The route
+
+**Ho Chi Minh City, 5 nights (Jan 11–16).** Fly in from Chiang Mai on Jan 11 and
+fly home from Tan Son Nhat (SGN) on Jan 16. The south in January is dry and around
+30°C.
+
+Jan 11 is the handover day. Plan the travel part in
+[itinerary-thailand.md](itinerary-thailand.md). This file starts once we land.
 
 ---
 
-## Route options
+## Ideas
 
-Vietnam is long (~1,000 miles end to end), so 7 full days means picking a region
-or committing to domestic flights. VietJet / Vietnam Airlines hops run ~$40–80
-and take ~2h. Overnight sleeper trains are an experience but cost a day.
+Five nights is a lot for one city, so mix in day trips. One overnight away also
+works if we want a change.
 
-<details>
-<summary><b>Option A — Hanoi 3 / Ninh Binh 1 / Ha Long or Cat Ba 2</b> (north only, least transit)</summary>
+**In the city:** District 1 walk (Notre-Dame Cathedral, Central Post Office, Nguyen
+Hue walking street), Ben Thanh Market, War Remnants Museum, Independence Palace,
+a rooftop bar, a street-food tour by motorbike.
 
-- Jan 9–11: Hanoi — Old Quarter, street food, egg coffee, train street
-- Jan 12: Ninh Binh day trip (Trang An boats, Mua Cave) — doable as a long day trip from Hanoi
-- Jan 13–14: Ha Long / Lan Ha Bay overnight cruise or Cat Ba island
-- Jan 15: back to Hanoi
-- Jan 16: fly home from HAN
+**Day trips:** Cu Chi tunnels (half day), Mekong Delta (full day, boats and
+canals), or an overnight in Can Tho for the early-morning floating market.
 
-**Trade-off:** no Hoi An, no south. January in the north is genuinely chilly (~15–20°C) and often grey — pack layers.
-</details>
-
-<details>
-<summary><b>Option B — Hanoi 3 / Da Nang–Hoi An 4</b> (two regions, one flight)</summary>
-
-- Jan 9–11: Hanoi (+ Ninh Binh day trip)
-- Jan 12: fly HAN → DAD (~1h20)
-- Jan 12–15: Hoi An — old town lanterns, tailors, An Bang beach, Marble Mountains, Ba Na Hills
-- Jan 16: fly home from DAD or SGN
-
-**Trade-off:** the balanced pick. Hoi An in January is mild and much drier than Hanoi.
-</details>
-
-<details>
-<summary><b>Option C — Ho Chi Minh City 3 / Mekong 1 / Hoi An 3</b> (south-first, warmest)</summary>
-
-- Jan 9–11: Ho Chi Minh City — District 1, War Remnants Museum, Cu Chi tunnels
-- Jan 12: Mekong Delta day trip
-- Jan 13–15: fly SGN → DAD, Hoi An
-- Jan 16: fly home from DAD
-
-**Trade-off:** warm and dry the whole time (southern Vietnam in January is ~30°C and sunny), but skips Hanoi entirely.
-</details>
-
-**Our pick:** _TBD_
-
-> **Flight-routing note:** whichever we choose determines which Vietnamese airport
-> we fly *into* from Thailand on Jan 9 (HAN vs. SGN vs. DAD) and which we fly
-> home from on Jan 16. Lock the route before buying the Jan 9 ticket.
+**Food:** bánh mì, cơm tấm, phở, bún thịt nướng, District 4 seafood, cà phê sữa đá.
 
 ---
 
 ## Decisions still open
 
-- [ ] Which route (A / B / C / other)
-- [ ] Arrival airport on Jan 9 decided → then book the Thailand→Vietnam flight
-- [ ] E-visas approved for all three of us before booking anything nonrefundable → [prep.md](prep.md)
-- [ ] Domestic Vietnam flights booked
+- [ ] E-visas approved for all three of us, with **Jan 11** as the start date → [prep.md](prep.md)
+- [ ] Any overnight trip out of the city (Mekong / Can Tho?)
+- [ ] Which day trips get pre-booked
 - [ ] Lodging booked for every night below
+- [ ] Flights home from SGN on Jan 16
 
 ---
 
-## Day 1 — Sat Jan 9  ·  🇹🇭 → 🇻🇳 handover day — plan this one in itinerary-thailand.md
+## Day 1 — Mon Jan 11  ·  arrive from Chiang Mai
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
+
+| Time | Plan | Cost | Booked? |
+|------|------|------|---------|
+| Morning   |  |  | [ ] |
+| Afternoon |  |  | [ ] |
+| Evening   |  |  | [ ] |
+
+**Food ideas:**
+
+**Getting around:** SGN → hotel: Grab or a taxi.
+
+**Notes:** Travel half of the day is planned in itinerary-thailand.md. The nonstop lands at 18:45, so tonight is dinner and bed.
+
+---
+
+## Day 2 — Tue Jan 12
+
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -83,27 +75,9 @@ and take ~2h. Overnight sleeper trains are an experience but cost a day.
 
 ---
 
-## Day 2 — Sun Jan 10
+## Day 3 — Wed Jan 13
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
-
-| Time | Plan | Cost | Booked? |
-|------|------|------|---------|
-| Morning   |  |  | [ ] |
-| Afternoon |  |  | [ ] |
-| Evening   |  |  | [ ] |
-
-**Food ideas:**
-
-**Getting around:**
-
-**Notes:**
-
----
-
-## Day 3 — Mon Jan 11
-
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -119,27 +93,9 @@ and take ~2h. Overnight sleeper trains are an experience but cost a day.
 
 ---
 
-## Day 4 — Tue Jan 12
+## Day 4 — Thu Jan 14
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
-
-| Time | Plan | Cost | Booked? |
-|------|------|------|---------|
-| Morning   |  |  | [ ] |
-| Afternoon |  |  | [ ] |
-| Evening   |  |  | [ ] |
-
-**Food ideas:**
-
-**Getting around:**
-
-**Notes:**
-
----
-
-## Day 5 — Wed Jan 13
-
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -155,9 +111,9 @@ and take ~2h. Overnight sleeper trains are an experience but cost a day.
 
 ---
 
-## Day 6 — Thu Jan 14
+## Day 5 — Fri Jan 15
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -169,31 +125,13 @@ and take ~2h. Overnight sleeper trains are an experience but cost a day.
 
 **Getting around:**
 
-**Notes:**
+**Notes:** Last full day.
 
 ---
 
-## Day 7 — Fri Jan 15
+## Day 6 — Sat Jan 16  ·  departure
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
-
-| Time | Plan | Cost | Booked? |
-|------|------|------|---------|
-| Morning   |  |  | [ ] |
-| Afternoon |  |  | [ ] |
-| Evening   |  |  | [ ] |
-
-**Food ideas:**
-
-**Getting around:**
-
-**Notes:**
-
----
-
-## Day 8 — Sat Jan 16  ·  departure
-
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -203,7 +141,7 @@ and take ~2h. Overnight sleeper trains are an experience but cost a day.
 
 **Food ideas:**
 
-**Getting around:**
+**Getting around:** Hotel → SGN. Leave plenty of time, the traffic is real.
 
 **Notes:**
 

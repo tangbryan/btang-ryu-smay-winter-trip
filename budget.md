@@ -26,9 +26,9 @@ Rough planning numbers, not quotes — replace with real figures as we book.
 
 | Category | Estimate per person | Actual |
 |----------|--------------------:|-------:|
-| International flights (home → BKK, VN → home) | | |
-| Thailand → Vietnam flight, Jan 9 | | |
-| Internal transport (both countries) | | |
+| International flights (home → BKK, SGN → home) | | |
+| Chiang Mai → Ho Chi Minh City flight, Jan 11 | | |
+| Thai domestic flights (BKK → KBV, KBV → CNX) + transfers | | |
 | Lodging (ryu 15 nights, btang 14, smay 13) | | |
 | Food & drink | | |
 | Activities & tours | | |

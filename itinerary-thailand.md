@@ -1,84 +1,70 @@
-# 🇹🇭 Thailand — Fri Jan 1 → Sat Jan 9, 2027
+# 🇹🇭 Thailand — Fri Jan 1 → Mon Jan 11, 2027
 
 [← back to README](README.md) · [Vietnam →](itinerary-vietnam.md) · [prep](prep.md) · [budget](budget.md)
 
-**Staggered arrivals in Bangkok:**
+## The route
+
+| Stop | Dates | Nights | Getting there |
+|------|-------|-------:|---------------|
+| **Bangkok** | arrivals → Mon Jan 4 | ryu 3 · btang 2 · smay 1 | Everyone flies in separately (below) |
+| **Krabi** | Mon Jan 4 → Fri Jan 8 | 4 | Fly Bangkok → Krabi (KBV), ~1h15 |
+| **Chiang Mai** | Fri Jan 8 → Mon Jan 11 | 3 | Fly Krabi → Chiang Mai (CNX), ~2h nonstop on Thai AirAsia |
+| → **Ho Chi Minh City** | Mon Jan 11 | — | Fly CNX → SGN. Continues in [itinerary-vietnam.md](itinerary-vietnam.md) |
+
+**Arrivals in Bangkok:**
 
 - **ryu** lands Fri Jan 1
 - **btang** lands Sat Jan 2
 - **smay** lands Sun Jan 3 at 23:40
 
-That means **Mon Jan 4 is the first full day with all three of us.** Jan 1–3 are
-for whoever has landed. Don't schedule anything there that smay would hate to miss.
+> ⚠️ **smay gets basically no Bangkok.** smay lands near midnight on Jan 3 and
+> we fly to Krabi on Jan 4, so Bangkok is one night's sleep for smay. Options:
+> take a late flight to Krabi on Jan 4 and spend the morning in Bangkok together,
+> or accept it and let ryu and btang cover Bangkok on Jan 1–3.
 
-Jan 9 is the handover day — it appears at the bottom of
-this file and again at the top of the Vietnam one. Only fill it in once (here).
+> ⚠️ **"Morning of the 11th" vs. the nonstop.** VietJet's nonstop Chiang Mai →
+> Ho Chi Minh City runs Mon/Wed/Fri/Sun, and Jan 11 is a Monday, but it leaves
+> CNX at **16:30** (lands SGN 18:45). A morning departure means connecting through
+> Bangkok. Choose between the two:
+> - **Nonstop at 16:30:** one flight, and we get most of Jan 11 in Chiang Mai, but we land in HCMC in the evening.
+> - **Morning via Bangkok:** can get us to HCMC earlier, depending on the connection, but it's two flights.
+>
+> Schedule as of VietJet's Oct 2026 announcement. Confirm on vietjetair.com before booking.
 
 ---
 
-## Route options
+## Ideas by stop
 
-Pick one, or frankenstein your own. Delete this whole section once we've decided.
+Sort these into days below once we've talked.
 
-> **Arrival check:** smay isn't in Bangkok until late Jan 3. Whichever route we
-> pick, the Bangkok days that count for all three start Jan 4. Option B and C
-> leave Bangkok on Jan 4, which gives smay almost no Bangkok. Either push the
-> first move to Jan 5, or let ryu and btang do Bangkok on Jan 1–3 while smay
-> sees it another time.
+**Bangkok:** Grand Palace + Wat Pho + ferry to Wat Arun (shoulders and knees
+covered), Chinatown (Yaowarat) street food at night, Chatuchak weekend market
+(Sat/Sun only, so Jan 2–3), Ayutthaya day trip (~1.5h north).
 
-Thailand's domestic flights are cheap (~$40–70 BKK→CNX or BKK→Krabi, ~1h15),
-so a two- or three-base trip is realistic in 8 days. Overnight trains and buses
-save a hotel night but eat a morning.
+**Krabi:** choose a base: Ao Nang (easier, more food and boats) or Railay
+(longtail only, more scenic). Railay beaches and cliffs, Four Islands or Hong Islands boat
+day, Tiger Cave Temple at sunrise (1,260 steps), Ko Yao Noi or Phi Phi day trip,
+kayaking the mangroves.
 
-<details>
-<summary><b>Option A — Bangkok 3 / Chiang Mai 4</b> (least transit, two very different cities)</summary>
-
-- Jan 2–4: Bangkok — temples, markets, food, one day trip (Ayutthaya)
-- Jan 5: fly BKK → CNX (morning, ~1h15)
-- Jan 5–8: Chiang Mai — old city, Doi Suthep, ethical elephant sanctuary, night bazaar
-- Jan 9: fly CNX → onward to Vietnam (check whether a direct CNX→Hanoi/HAN exists, otherwise via BKK)
-
-**Trade-off:** no beach. Best if we care more about cities and mountains than islands.
-</details>
-
-<details>
-<summary><b>Option B — Bangkok 2 / Krabi 3 / Phuket 2</b> (beach-heavy, south only)</summary>
-
-- Jan 2–3: Bangkok
-- Jan 4: fly BKK → KBV
-- Jan 4–6: Krabi / Railay / Ao Nang — island hopping, Four Islands tour
-- Jan 7: ferry or van Krabi → Phuket (~3–4h)
-- Jan 7–8: Phuket — Old Town, Phi Phi day trip
-- Jan 9: fly HKT → Vietnam (good connections via BKK or direct to SGN)
-
-**Trade-off:** January is peak season in the south — book lodging early, expect crowds and high prices.
-</details>
-
-<details>
-<summary><b>Option C — Bangkok 2 / Chiang Mai 3 / Ko Samui 2</b> (a bit of everything, most transit)</summary>
-
-- Jan 2–3: Bangkok
-- Jan 4–6: Chiang Mai
-- Jan 7–8: Ko Samui (fly CNX → USM, usually via BKK)
-- Jan 9: fly USM → Vietnam
-
-**Trade-off:** three flights in eight days. Ambitious but doable if we pack light.
-</details>
-
-**Our pick:** _TBD_
+**Chiang Mai:** old city temples, Doi Suthep, an *ethical* elephant sanctuary
+(no riding), a cooking class, **Saturday Walking Street (Wua Lai) on Jan 9** and
+**Sunday Walking Street (Ratchadamnoen) on Jan 10**, khao soi everywhere. January
+mornings are cool, so bring a light layer.
 
 ---
 
 ## Decisions still open
 
-- [ ] Which route (A / B / C / other)
-- [ ] Internal Thailand flights booked → track in [prep.md](prep.md)
+- [ ] Bangkok → Krabi flight: what time on Jan 4, and from which Bangkok airport (BKK or DMK, depending on airline)
+- [ ] Krabi base: Ao Nang or Railay
+- [ ] Krabi → Chiang Mai flight booked (Jan 8)
+- [ ] Chiang Mai → Ho Chi Minh City on Jan 11: 16:30 nonstop, or morning via Bangkok
 - [ ] Lodging booked for every night below
 - [ ] One "splurge" activity we all agree on
 
 ---
 
-## Day 0 — Fri Jan 1  ·  ryu lands (solo)
+## Day 1 — Fri Jan 1  ·  ryu lands (solo)
 
 **Who's here:** ryu · **Lands:** _time TBD_
 
@@ -98,11 +84,11 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 1 — Sat Jan 2  ·  btang lands
+## Day 2 — Sat Jan 2  ·  btang lands
 
 **Who's here:** ryu, btang · **btang lands:** _time TBD_
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Bangkok · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -114,15 +100,53 @@ save a hotel night but eat a morning.
 
 **Getting around:**
 
-**Notes:**
+**Notes:** Chatuchak weekend market is open today and tomorrow.
 
 ---
 
-## Day 2 — Sun Jan 3  ·  smay lands 23:40
+## Day 3 — Sun Jan 3  ·  smay lands 23:40
 
 **Who's here:** ryu, btang (smay lands at BKK 23:40 on Etihad EY400 and goes straight to the hotel)
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Bangkok · **Lodging:** _TBD_ · **Booked:** [ ]
+
+| Time | Plan | Cost | Booked? |
+|------|------|------|---------|
+| Morning   |  |  | [ ] |
+| Afternoon |  |  | [ ] |
+| Evening   |  |  | [ ] |
+
+**Food ideas:**
+
+**Getting around:**
+
+**Notes:** Last full Bangkok day. Do the must-sees today.
+
+---
+
+## Day 4 — Mon Jan 4  ·  Bangkok → Krabi  ·  all three together
+
+**Who's here:** everyone
+
+**Base:** Krabi · **Lodging:** _TBD_ · **Booked:** [ ]
+
+| Time | Plan | Cost | Booked? |
+|------|------|------|---------|
+| Morning   |  |  | [ ] |
+| Afternoon |  |  | [ ] |
+| Evening   |  |  | [ ] |
+
+**Food ideas:**
+
+**Getting around:** Fly Bangkok → Krabi (KBV), ~1h15. Then a taxi to Ao Nang, or a longtail to Railay.
+
+**Notes:**
+
+---
+
+## Day 5 — Tue Jan 5
+
+**Base:** Krabi · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -138,27 +162,9 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 3 — Mon Jan 4  ·  first full day, all three
+## Day 6 — Wed Jan 6
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
-
-| Time | Plan | Cost | Booked? |
-|------|------|------|---------|
-| Morning   |  |  | [ ] |
-| Afternoon |  |  | [ ] |
-| Evening   |  |  | [ ] |
-
-**Food ideas:**
-
-**Getting around:**
-
-**Notes:**
-
----
-
-## Day 4 — Tue Jan 5
-
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Krabi · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -174,9 +180,9 @@ save a hotel night but eat a morning.
 
 ---
 
-## Day 5 — Wed Jan 6
+## Day 7 — Thu Jan 7
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Krabi · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -187,14 +193,32 @@ save a hotel night but eat a morning.
 **Food ideas:**
 
 **Getting around:**
+
+**Notes:** Last full Krabi day.
+
+---
+
+## Day 8 — Fri Jan 8  ·  Krabi → Chiang Mai
+
+**Base:** Chiang Mai · **Lodging:** _TBD_ · **Booked:** [ ]
+
+| Time | Plan | Cost | Booked? |
+|------|------|------|---------|
+| Morning   |  |  | [ ] |
+| Afternoon |  |  | [ ] |
+| Evening   |  |  | [ ] |
+
+**Food ideas:**
+
+**Getting around:** Fly KBV → CNX, ~2h nonstop (Thai AirAsia).
 
 **Notes:**
 
 ---
 
-## Day 6 — Thu Jan 7
+## Day 9 — Sat Jan 9
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Chiang Mai · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -206,13 +230,13 @@ save a hotel night but eat a morning.
 
 **Getting around:**
 
-**Notes:**
+**Notes:** Saturday Walking Street (Wua Lai Rd) in the evening.
 
 ---
 
-## Day 7 — Fri Jan 8
+## Day 10 — Sun Jan 10
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Chiang Mai · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -224,13 +248,13 @@ save a hotel night but eat a morning.
 
 **Getting around:**
 
-**Notes:**
+**Notes:** Sunday Walking Street (Ratchadamnoen Rd, old city) in the evening.
 
 ---
 
-## Day 8 — Sat Jan 9  ·  🇹🇭 → 🇻🇳 handover day
+## Day 11 — Mon Jan 11  ·  🇹🇭 → 🇻🇳 handover day
 
-**Base:** _TBD_ · **Lodging:** _TBD_ · **Booked:** [ ]
+**Base:** Chiang Mai → Ho Chi Minh City · **Lodging:** _TBD_ · **Booked:** [ ]
 
 | Time | Plan | Cost | Booked? |
 |------|------|------|---------|
@@ -240,9 +264,9 @@ save a hotel night but eat a morning.
 
 **Food ideas:**
 
-**Getting around:**
+**Getting around:** Fly CNX → SGN. The nonstop leaves 16:30 and lands 18:45; a morning departure connects via Bangkok. See the note at the top.
 
-**Notes:**
+**Notes:** This day appears in both files. Plan it here; the Vietnam file picks up once we land.
 
 ---
 
