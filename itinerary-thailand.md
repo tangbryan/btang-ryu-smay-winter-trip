@@ -265,6 +265,9 @@ mornings are cool, so bring a light layer.
 **Food ideas:**
 
 **Getting around:** Fly CNX → SGN (btang books). The nonstop leaves 16:30 and lands 18:45; a morning departure connects via Bangkok. See the note at the top.
+https://us.trip.com/flights/showfarefirst?dcity=cnx&acity=sgn&ddate=2027-01-11&rdate=2027-01-14&triptype=ow&class=y&lowpricesource=searchform&quantity=3&searchboxarg=t&nonstoponly=off&sort=recommended
+
+https://travel.capitalone.com/flights/shop/?origin=CNX&destination=SGN&departureDate=2027-01-11&tripCategory=one_way&stopsOption=ANY_NUMBER&adultsCount=1&childrenCount=0&infantsInSeatCount=0&infantsOnLapCount=0
 
 **Notes:** This day appears in both files. Plan it here; the Vietnam file picks up once we land.
 
